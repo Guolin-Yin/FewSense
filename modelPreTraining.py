@@ -167,10 +167,10 @@ class PreTrainModel:
 
 def Run_Pretraining(N_train_classes):
     config = getConfig( )
-    config.source = 'lab'
-    config.train_dir = "/media/b218/HOME/Code_ds/SensingDataset/" + "SignFi/Dataset"
-    config.N_base_classes = N_train_classes
-    config.lr = 3e-4
+    config.source = 'lab' # specify the source of data "lab" or "home
+    config.train_dir = "" #specify the data directory e.g.,: "/media/b218/HOME/Code_ds/SensingDataset/" + "SignFi/Dataset"
+    config.N_base_classes = N_train_classes # specify the number of training classes
+    config.lr = 3e-4 # specify the learning rate
     
     # Declare objects
     dataLoadObj = signDataLoader( config = config,)
